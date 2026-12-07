@@ -44,4 +44,3 @@ Put the image at `public/profile.jpg` and add this line to `app/globals.css`:
 ```css
 :root { --pf-photo: url(/profile.jpg); }
 ```
-"# shaharyar" 
