@@ -1,0 +1,656 @@
+[
+ {
+  "key": "phonatic",
+  "filter": "ai",
+  "icon": "phone-call",
+  "tag": "Voice AI",
+  "title": "PhonaticAgent",
+  "summary": "A multi-tenant AI receptionist that answers, books and escalates calls for home-service businesses.",
+  "status": "Live in early access",
+  "role": "Product design, UX/UI, full-stack development, voice agent design, integrations, billing and admin tooling",
+  "type": "Multi-tenant SaaS",
+  "stack": [
+   {
+    "kind": "i",
+    "icon": "mic",
+    "label": "Voice AI",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-mic\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "python",
+    "label": "Python",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-python\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "brain-circuit",
+    "label": "LLM summaries",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-brain-circuit\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "calendar",
+    "label": "Google Calendar API",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-calendar\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "stripe",
+    "label": "Stripe Billing",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-stripe\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "database",
+    "label": "SQL database",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-database\"/></svg>"
+   }
+  ],
+  "challenge": "Small trade businesses such as plumbers, HVAC and electricians miss calls while they are on a job, at night and at weekends. Each missed call can be a lost job or an emergency that goes to a competitor. A receptionist is expensive, and plain voicemail loses the lead.",
+  "solution": [
+   {
+    "icon": "phone-call",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-phone-call\"/></svg>",
+    "title": "Answers in your name",
+    "text": "Each business gets an AI receptionist on its own number. It answers in the business name, 24/7, with after-hours behaviour chosen by the owner."
+   },
+   {
+    "icon": "calendar",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-calendar\"/></svg>",
+    "title": "Books real slots",
+    "text": "It checks the owner's Google Calendar, books only open slots with buffers and never double books. If needed it takes a message instead."
+   },
+   {
+    "icon": "bell",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-bell\"/></svg>",
+    "title": "Flags the urgent",
+    "text": "Owner-defined keywords such as a gas smell or a flood trigger an immediate transfer, a text alert or both."
+   },
+   {
+    "icon": "file-text",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-file-text\"/></svg>",
+    "title": "Records everything",
+    "text": "Every call is saved with its recording, transcript, AI summary and caller type, so nothing is lost."
+   }
+  ],
+  "how": [
+   "A customer calls the business number.",
+   "The AI answers and understands the request.",
+   "It checks the calendar and books an open slot, or takes a message.",
+   "The customer gets a confirmation. Urgent calls go to the owner straight away.",
+   "Recording, transcript and summary land in the dashboard."
+  ],
+  "features": [
+   "24/7 call answering",
+   "Two-way Google Calendar sync",
+   "Urgent-call rules and transfers",
+   "Approved answers only: owner's services, prices and FAQs",
+   "Four voices with custom greeting and speed",
+   "Reports: answer rate, jobs booked, busiest hours",
+   "Up to five businesses per login",
+   "Team access, two-factor auth, audit log, data export"
+  ],
+  "outcomes": [
+   {
+    "big": "24/7",
+    "label": "Calls answered"
+   },
+   {
+    "big": "11",
+    "label": "Core features"
+   },
+   {
+    "big": "5",
+    "label": "Businesses per login"
+   }
+  ],
+  "iconSvg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-phone-call\"/></svg>",
+  "link": null
+ },
+ {
+  "key": "knowledge",
+  "filter": "ai",
+  "icon": "book-open",
+  "tag": "RAG",
+  "title": "Knowledge Assistant",
+  "summary": "A self-serve RAG chatbot platform that answers only from your own documents and website.",
+  "status": "Live product",
+  "link": [
+   "https://adminassistant.reshortai.com",
+   "Open the live product"
+  ],
+  "role": "Product design, UX/UI, RAG pipeline and prompt design, backend and admin app, embeddable widget, analytics",
+  "type": "Self-serve AI product",
+  "stack": [
+   {
+    "kind": "i",
+    "icon": "book-open",
+    "label": "RAG pipeline",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-book-open\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "database",
+    "label": "Vector search",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-database\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "brain-circuit",
+    "label": "LLM",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-brain-circuit\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "globe",
+    "label": "Web crawler",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-globe\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "javascript",
+    "label": "Embeddable widget",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-javascript\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "layout-dashboard",
+    "label": "Admin web app",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-layout-dashboard\"/></svg>"
+   }
+  ],
+  "challenge": "Generic chatbots invent answers, and support teams field the same questions every day. Businesses want a bot that knows their policies, prices and documents, admits when it does not know and hands off to a person when needed.",
+  "solution": [
+   {
+    "icon": "file-text",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-file-text\"/></svg>",
+    "title": "Bring your content",
+    "text": "Upload PDF, DOCX, CSV or XLSX files up to 10 MB each, or add a site URL. The crawler follows links for up to 30 pages."
+   },
+   {
+    "icon": "scan-text",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-scan-text\"/></svg>",
+    "title": "Grounded answers only",
+    "text": "Content is chunked, embedded and stored in a vector index. The LLM answers from the retrieved chunks, in the brand's tone."
+   },
+   {
+    "icon": "bell",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-bell\"/></svg>",
+    "title": "Honest when unsure",
+    "text": "If nothing relevant is found, the bot says so, logs the question and offers a follow-up instead of guessing."
+   },
+   {
+    "icon": "code",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-code\"/></svg>",
+    "title": "One-line embed",
+    "text": "Branding, welcome message and suggested questions are set in the dashboard, then the widget goes on any site with a single script tag."
+   }
+  ],
+  "how": [
+   "Upload files or add a website.",
+   "The content is indexed into chunks and vectors.",
+   "A visitor asks a question in the widget.",
+   "Relevant chunks are retrieved and the LLM answers from them.",
+   "If nothing matches, the bot says so and offers human follow-up."
+  ],
+  "features": [
+   "Per-document indexing status",
+   "Playground with suggested questions",
+   "Branding, tone presets and live preview",
+   "Optional pre-chat lead form with CSV export",
+   "Human handoff queue: New, Contacted, Resolved",
+   "Insights: ratings and unanswered questions",
+   "Guided onboarding checklist",
+   "Account and data deletion for owners"
+  ],
+  "outcomes": [
+   {
+    "big": "30",
+    "label": "Pages crawled per site"
+   },
+   {
+    "big": "10 MB",
+    "label": "Per uploaded file"
+   },
+   {
+    "big": "1 line",
+    "label": "To embed"
+   }
+  ],
+  "iconSvg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-book-open\"/></svg>"
+ },
+ {
+  "key": "pdfnova",
+  "filter": "saas",
+  "icon": "file-stack",
+  "tag": "Platform",
+  "title": "PDFNova",
+  "summary": "A free document platform with 84 tools, chainable workflows, AI tools and a public REST API.",
+  "status": "",
+  "role": "Product strategy, UX/UI, Next.js frontend, FastAPI backend and API, AI features, security design, developer docs",
+  "type": "Document platform",
+  "stack": [
+   {
+    "kind": "b",
+    "icon": "nextdotjs",
+    "label": "Next.js",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-nextdotjs\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "react",
+    "label": "React",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-react\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "typescript",
+    "label": "TypeScript",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-typescript\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "python",
+    "label": "Python",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-python\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "fastapi",
+    "label": "FastAPI",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-fastapi\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "sparkles",
+    "label": "LLM tools",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-sparkles\"/></svg>"
+   }
+  ],
+  "challenge": "Document tools are often expensive, cluttered, full of upsells and careless with private files. People juggle several apps to merge, convert, sign, compress and protect one set of documents.",
+  "solution": [
+   {
+    "icon": "boxes",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-boxes\"/></svg>",
+    "title": "84 tools in 8 categories",
+    "text": "Searchable tools with filters, favourites and recently used, covering organize, optimize, convert, edit, security, AI and image work."
+   },
+   {
+    "icon": "git-merge",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-git-merge\"/></svg>",
+    "title": "Workflow builder",
+    "text": "A drag-and-drop canvas chains and branches tools, with ready-made workflows and scheduled runs on new files."
+   },
+   {
+    "icon": "sparkles",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-sparkles\"/></svg>",
+    "title": "AI tools",
+    "text": "Summaries, layout-preserving translation in 40+ languages, chat with page citations, data extraction and smart redaction."
+   },
+   {
+    "icon": "plug",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-plug\"/></svg>",
+    "title": "Developer API",
+    "text": "REST API v1 with scoped free keys, resumable uploads, signed webhooks, OpenAPI docs, a Python SDK and a CLI."
+   }
+  ],
+  "how": [
+   "Drop a file: PDF, Word, Excel, PowerPoint, images and more.",
+   "Pick what to do. The site suggests tools for that file type.",
+   "Download the result. The file then deletes itself."
+  ],
+  "features": [
+   "Batch runner: up to 100 files, one ZIP download",
+   "OCR in 50+ languages",
+   "PDF to Word, Excel and PowerPoint",
+   "Private mode: basic tools run in the browser",
+   "Encryption at rest and auto-delete after 1 hour",
+   "Dashboard with teams and API usage chart",
+   "English and Urdu with right-to-left layout",
+   "Light, dark and system themes"
+  ],
+  "outcomes": [
+   {
+    "big": "84",
+    "label": "Tools in 8 categories"
+   },
+   {
+    "big": "40+",
+    "label": "Translation languages"
+   },
+   {
+    "big": "100",
+    "label": "Files per batch"
+   }
+  ],
+  "iconSvg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-file-stack\"/></svg>",
+  "link": null
+ },
+ {
+  "key": "prebuilt",
+  "filter": "saas",
+  "icon": "shopping-cart",
+  "tag": "SaaS",
+  "title": "PrebuiltProfit",
+  "summary": "A multi-tenant Shopify SaaS covering orders, inventory, tracking, support, SEO and profit.",
+  "status": "",
+  "role": "Product design, UX/UI, full-stack Laravel development, Shopify app integration, AI features, billing and admin tooling",
+  "type": "Multi-tenant SaaS",
+  "stack": [
+   {
+    "kind": "b",
+    "icon": "laravel",
+    "label": "PHP Laravel",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-laravel\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "mysql",
+    "label": "MySQL",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-mysql\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "shopify",
+    "label": "Shopify Admin API",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-shopify\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "workflow",
+    "label": "Queues and jobs",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-workflow\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "link-2",
+    "label": "Webhooks",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-link-2\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "sparkles",
+    "label": "LLM features",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-sparkles\"/></svg>"
+   }
+  ],
+  "challenge": "Store owners juggle the Shopify admin, supplier orders, tracking emails, SEO fixes, ad spend and profit spreadsheets. They can sell at a loss without noticing, spend hours answering \"where is my order?\" and run product pages with weak titles and missing alt text.",
+  "solution": [
+   {
+    "icon": "package-check",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-package-check\"/></svg>",
+    "title": "Orders and inventory on autopilot",
+    "text": "Automatic order routing with an exceptions queue, and bulk inventory sync that reports success or failure per item."
+   },
+   {
+    "icon": "map-pin",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-map-pin\"/></svg>",
+    "title": "Branded tracking",
+    "text": "A tracking page inside the store theme or as a standalone link, with a custom delivery message."
+   },
+   {
+    "icon": "search-code",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-search-code\"/></svg>",
+    "title": "AI SEO with approval",
+    "text": "A store health score, issues ranked P0 to P2 and \"Fix with AI\" per issue. Every change waits in an approval queue."
+   },
+   {
+    "icon": "trending-up",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-trending-up\"/></svg>",
+    "title": "Profit visibility",
+    "text": "Profit calculator, profit dashboard and ad spend tracking show the real margin per product."
+   }
+  ],
+  "how": [
+   "Take the onboarding quiz and create an account.",
+   "Connect Shopify with one-click OAuth. Products and orders sync in the background.",
+   "Turn on routing, inventory sync, the tracking page, AI support and AI SEO.",
+   "Monitor profit, ad spend and alerts in one dashboard, and approve AI changes first."
+  ],
+  "features": [
+   "Multiple stores with plan-based limits",
+   "AI support inbox for customer emails",
+   "Product research inside the dashboard",
+   "Alerts, analytics and activity log",
+   "Subscriptions with several tiers",
+   "Super admin panel: tenants, billing events, failed jobs",
+   "Support tickets and AI settings for staff",
+   "AI suggestions never change a store without approval"
+  ],
+  "outcomes": [
+   {
+    "big": "Multi-store",
+    "label": "Shopify connections"
+   },
+   {
+    "big": "P0 to P2",
+    "label": "AI SEO issue ranking"
+   },
+   {
+    "big": "Approval",
+    "label": "Queue before AI edits"
+   }
+  ],
+  "iconSvg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-shopping-cart\"/></svg>",
+  "link": null
+ },
+ {
+  "key": "dudu",
+  "filter": "mobile",
+  "icon": "smartphone",
+  "tag": "Mobile app",
+  "title": "Dudu",
+  "summary": "A voice-first iOS and Android app for logging income and expenses by speaking.",
+  "status": "Ready for app-store launch",
+  "role": "Mobile app development, generative AI integration and custom software",
+  "type": "Mobile app",
+  "stack": [
+   {
+    "kind": "b",
+    "icon": "expo",
+    "label": "React Native (Expo)",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-expo\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "typescript",
+    "label": "TypeScript",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-typescript\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "python",
+    "label": "Python",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-python\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "flask",
+    "label": "Flask REST API",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-flask\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "mysql",
+    "label": "MySQL",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-mysql\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "mic",
+    "label": "Whisper speech-to-text",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-mic\"/></svg>"
+   }
+  ],
+  "challenge": "People stop using expense trackers because typing every purchase is tedious. The goal was to make logging one tap and one sentence, for a worldwide audience using several languages and currencies.",
+  "solution": [
+   {
+    "icon": "mic",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-mic\"/></svg>",
+    "title": "Speak to log",
+    "text": "Tap the mic and say \"I spent 20 on coffee yesterday\". The app saves the amount, date and category, then confirms by voice and on screen."
+   },
+   {
+    "icon": "brain-circuit",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-brain-circuit\"/></svg>",
+    "title": "Understands real speech",
+    "text": "An LLM picks one action through tool calling: add, totals, report, undo or answer. It can handle several entries in one sentence."
+   },
+   {
+    "icon": "calculator",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-calculator\"/></svg>",
+    "title": "Numbers from the database",
+    "text": "A Flask backend validates amounts and dates and does every calculation in the database, never in the AI."
+   },
+   {
+    "icon": "message-circle",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-message-circle\"/></svg>",
+    "title": "Ask your money questions",
+    "text": "Questions like \"How much did I spend this week?\" get spoken or on-screen answers, plus voice-requested reports."
+   }
+  ],
+  "how": [
+   "Record: the app captures a short voice clip.",
+   "Transcribe: speech becomes text on the server.",
+   "Understand: the LLM chooses one action via tool calling.",
+   "Validate and execute: the backend checks the data and calculates in the database.",
+   "Reply: a short confirmation appears and is spoken aloud."
+  ],
+  "features": [
+   "Talk screen with big mic and monthly totals",
+   "Entries grouped by day with search and filters",
+   "Ledger report with running balances",
+   "Manual add and edit with date and category chips",
+   "8 languages and 10 currencies",
+   "\"Save directly\" or \"Ask first\" mode with 10-second undo",
+   "Spoken replies can be turned off",
+   "In-app account deletion, privacy and terms pages"
+  ],
+  "outcomes": [
+   {
+    "big": "8",
+    "label": "Languages"
+   },
+   {
+    "big": "10",
+    "label": "Currencies"
+   },
+   {
+    "big": "1",
+    "label": "Sentence per entry"
+   }
+  ],
+  "iconSvg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-smartphone\"/></svg>",
+  "link": null
+ },
+ {
+  "key": "cod",
+  "filter": "automation",
+  "icon": "workflow",
+  "tag": "Automation",
+  "title": "COD Store Autopilot",
+  "summary": "A 53-step n8n system that stops fake and returned cash-on-delivery orders before dispatch.",
+  "status": "Pilot-ready",
+  "role": "AI automation, voice and WhatsApp agent design and generative AI integration",
+  "type": "n8n automation",
+  "stack": [
+   {
+    "kind": "b",
+    "icon": "n8n",
+    "label": "n8n",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-n8n\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "googlegemini",
+    "label": "Gemini API",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-googlegemini\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "whatsapp",
+    "label": "WhatsApp Cloud API",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-whatsapp\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "googlesheets",
+    "label": "Google Sheets",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-googlesheets\"/></svg>"
+   },
+   {
+    "kind": "b",
+    "icon": "gmail",
+    "label": "Gmail",
+    "svg": "<svg class=\"ic ic-brand\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#b-gmail\"/></svg>"
+   },
+   {
+    "kind": "i",
+    "icon": "link-2",
+    "label": "Webhooks",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-link-2\"/></svg>"
+   }
+  ],
+  "challenge": "In Pakistan, India and the Gulf most online orders are cash on delivery. Some customers never pick up, give vague addresses or refuse the parcel at the door. The store pays courier fees both ways and stock sits stuck for weeks.",
+  "solution": [
+   {
+    "icon": "gauge",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-gauge\"/></svg>",
+    "title": "Risk score for every order",
+    "text": "Each order gets a 0 to 100 score from the phone number, an AI address check, delivery history and order value, with plain-language reasons."
+   },
+   {
+    "icon": "map-pin",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-map-pin\"/></svg>",
+    "title": "AI address check",
+    "text": "Gemini judges whether a rider could find the address in English, Urdu or Roman Urdu, and drafts a polite question when details are missing."
+   },
+   {
+    "icon": "message-circle",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-message-circle\"/></svg>",
+    "title": "WhatsApp confirmation",
+    "text": "Risky orders are confirmed with the customer on WhatsApp. Replies like \"han ji bhej dein\" are understood and the order is updated."
+   },
+   {
+    "icon": "bell",
+    "svg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-bell\"/></svg>",
+    "title": "Follow-up and nightly report",
+    "text": "A reminder after 6 hours, an owner alert after 24 hours and a nightly summary with estimated courier cost saved."
+   }
+  ],
+  "how": [
+   "Intake: receive, de-duplicate, normalise the phone and look up history.",
+   "Check the address with AI and compute the risk score.",
+   "Route by risk: low ships, medium and high get a WhatsApp confirmation.",
+   "Read the customer's reply and confirm, cancel or update the address.",
+   "Follow up hourly and send the owner a nightly report."
+  ],
+  "features": [
+   "Four connected n8n workflows",
+   "Customer history of returns and cancellations",
+   "Every order, reply and follow-up logged",
+   "AI never cancels an order on its own",
+   "Falls back to simple rules if the AI fails",
+   "Manual-call flag if WhatsApp is unreachable",
+   "Meta-approved message templates",
+   "Roadmap: smart courier booking and cash reconciliation"
+  ],
+  "outcomes": [
+   {
+    "big": "53",
+    "label": "Workflow steps"
+   },
+   {
+    "big": "0 to 100",
+    "label": "Risk score"
+   },
+   {
+    "big": "6h / 24h",
+    "label": "Reminder and escalation"
+   }
+  ],
+  "iconSvg": "<svg class=\"ic\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#i-workflow\"/></svg>",
+  "link": null
+ }
+]
